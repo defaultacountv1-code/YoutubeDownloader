@@ -1,1 +1,1 @@
-Does exactly what it says, to run it Access go to dist -> YoutubeDownloader.exe
+Does exactly what it says, to run it go to dist -> YoutubeDownloader.exe
